@@ -1,0 +1,60 @@
+{
+  "resume_id": "default",
+  "personal": {
+    "full_name": "Alex Rivera",
+    "title": "Cloud & DevOps Engineer",
+    "email": "alex.rivera@example.com",
+    "phone": "+1-555-0194",
+    "location": "Austin, TX, USA",
+    "summary": "Cloud engineer specializing in AWS serverless architectures, Infrastructure as Code, and automated security operations.",
+    "links": {
+      "github": "https://github.com/alexrivera-cloud",
+      "linkedin": "https://linkedin.com/in/alexrivera-cloud"
+    }
+  },
+  "experience": [
+    {
+      "id": "001",
+      "company": "Nimbus Cloud Systems",
+      "role": "Senior Cloud Engineer",
+      "location": "Austin, TX",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "highlights": [
+        "Designed event-driven serverless APIs using AWS Lambda, API Gateway, and DynamoDB handling 2M+ daily requests.",
+        "Automated multi-account infrastructure provisioning with AWS SAM and CloudFormation.",
+        "Reduced API p99 latency by 38% through DynamoDB single-table key design and Lambda memory tuning."
+      ]
+    },
+    {
+      "id": "002",
+      "company": "Stratos FinTech",
+      "role": "Cloud Infrastructure Engineer",
+      "location": "Remote",
+      "start_date": "2020-06",
+      "end_date": "2023-02",
+      "highlights": [
+        "Migrated monolithic REST services to containerized and serverless AWS workloads.",
+        "Implemented API Gateway usage plans, WAF rules, and IAM least-privilege policies across 15 microservices."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "001",
+      "institution": "University of Texas at Austin",
+      "degree": "B.S. in Computer Science",
+      "graduation_year": 2020,
+      "honors": "Magna Cum Laude"
+    }
+  ],
+  "skills": {
+    "cloud_platforms": ["AWS (Lambda, API Gateway, DynamoDB, CloudFormation, SAM, S3, IAM)"],
+    "languages": ["Python", "TypeScript", "Bash", "SQL"],
+    "iac_and_devops": ["AWS SAM", "CloudFormation", "Terraform", "GitHub Actions", "Docker"],
+    "certifications": [
+      "AWS Certified Solutions Architect - Associate",
+      "AWS Certified Developer - Associate"
+    ]
+  }
+}
